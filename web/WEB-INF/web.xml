@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.1" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd">
+    <servlet>
+        <servlet-name>ServletConexion</servlet-name>
+        <servlet-class>DB.ServletConexion</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Servlet</servlet-name>
+        <servlet-class>DB.Servlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>DBServlet</servlet-name>
+        <servlet-class>DB.DBServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletConexion</servlet-name>
+        <url-pattern>/ServletConexion</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Servlet</servlet-name>
+        <url-pattern>/Servlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>DBServlet</servlet-name>
+        <url-pattern>/DBServlet</url-pattern>
+    </servlet-mapping>
+</web-app>
